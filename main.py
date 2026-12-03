@@ -46,7 +46,7 @@ def _validate_nodes(x_nodes, y_nodes):
                 )
 
 
-# 2. INTERPOLATION METHODS (FROM SCRATCH)
+# 2. INTERPOLATION METHODS
 
 def lagrange_eval(x_nodes: np.ndarray, y_nodes: np.ndarray, x):
     """Evaluate Lagrange interpolating polynomial at scalar or array x in O(n^2)."""
